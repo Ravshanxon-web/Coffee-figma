@@ -1,8 +1,8 @@
-
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
 import Offer from "./components/Offer";
 import Gallery from "./components/Gallery";
+import News from "./components/News";
 import LastPage from "./components/LastPage";
 
 function App() {
@@ -12,6 +12,7 @@ function App() {
       <Hero />
       <Offer />
       <Gallery />
+      <News />
       <LastPage />
     </div>
   );
