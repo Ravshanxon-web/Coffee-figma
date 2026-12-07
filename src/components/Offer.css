@@ -1,0 +1,123 @@
+
+.offer {
+  width: 100%;
+  min-height: 550px;
+  background-color: white;
+  padding: 40px 7%;
+  color: black;
+}
+
+.offer-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 35px;
+}
+
+.offer-header h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.offer-header p {
+  color: #777;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.offer-arrows {
+  display: flex;
+  gap: 15px;
+}
+
+.offer-arrows button {
+  width: 40px;
+  height: 40px;
+  border: none;
+  border-radius: 50%;
+  background-color: #ff4938;
+  color: white;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+.offer-products {
+  display: flex;
+  justify-content: space-between;
+  gap: 30px;
+}
+
+.product-card {
+  width: 33.33%;
+}
+
+.product-card img {
+  width: 100%;
+  height: 230px;
+  object-fit: contain;
+  margin-bottom: 20px;
+}
+
+.product-card h4 {
+  font-size: 17px;
+  margin-bottom: 12px;
+}
+
+.product-card h3 {
+  font-size: 22px;
+  margin-bottom: 12px;
+}
+
+.product-card p {
+  color: #888;
+  font-size: 13px;
+  line-height: 1.6;
+  margin-bottom: 20px;
+}
+
+.product-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.quantity {
+  display: flex;
+  align-items: center;
+  border: 1px solid #555;
+  height: 45px;
+}
+
+.quantity span {
+  width: 40px;
+  text-align: center;
+  font-size: 17px;
+}
+
+.quantity div {
+  display: flex;
+  flex-direction: column;
+}
+
+.quantity button {
+  width: 35px;
+  height: 22px;
+  background-color: white;
+  border: none;
+  border-left: 1px solid #555;
+  cursor: pointer;
+  font-size: 15px;
+}
+
+.delivery-btn {
+  background-color: #ff4938;
+  color: white;
+  border: none;
+  padding: 14px 22px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.delivery-btn:hover {
+  background-color: #e83222;
+}
