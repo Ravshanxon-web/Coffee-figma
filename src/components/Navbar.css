@@ -1,0 +1,22 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: black;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background-color: black;
+  overflow: hidden;
+  position: relative;
+  background-image: url("./assets/backgroundimg.png");
+  background-repeat: repeat-y;
+  background-position: left top;
+}
