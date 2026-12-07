@@ -1,0 +1,45 @@
+
+.hero {
+  width: 100%;
+  min-height: 460px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 30px;
+}
+
+.hero-content {
+  width: 43%;
+}
+
+.hero-content h1 {
+  color: white;
+  font-size: 54px;
+  line-height: 1.2;
+  margin-bottom: 30px;
+}
+
+.hero-content p {
+  color: #ccc;
+  font-size: 18px;
+  line-height: 1.6;
+  margin-bottom: 40px;
+}
+
+.hero-content button {
+  background-color: #ff4938;
+  color: white;
+  border: none;
+  padding: 17px 32px;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+.hero-image {
+  width: 57%;
+}
+
+.hero-image img {
+  width: 100%;
+}
