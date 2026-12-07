@@ -1,0 +1,101 @@
+
+.last-page {
+  width: 100%;
+  background-color: #100704;
+  color: white;
+  padding: 50px 7% 15px;
+}
+
+.last-container {
+  display: flex;
+  justify-content: space-between;
+  gap: 35px;
+  padding-bottom: 40px;
+}
+
+.last-about {
+  width: 25%;
+}
+
+.last-about h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #ff4938;
+  font-size: 22px;
+  margin-bottom: 22px;
+}
+
+.last-about h2 svg {
+  font-size: 32px;
+}
+
+.last-about p {
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.last-about span {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+}
+
+.last-links,
+.last-follow {
+  width: 20%;
+}
+
+.last-links h3,
+.last-follow h3 {
+  font-size: 18px;
+  font-weight: 400;
+  margin-bottom: 23px;
+}
+
+.last-links a {
+  display: block;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+
+.last-links a:hover {
+  color: #ff4938;
+}
+
+.last-socials {
+  display: flex;
+  gap: 22px;
+}
+
+.last-socials a {
+  width: 31px;
+  height: 31px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  border: 1px solid #51433e;
+  border-radius: 50%;
+  color: white;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.last-socials a:hover {
+  background-color: #ff4938;
+  border-color: #ff4938;
+}
+
+.last-bottom {
+  border-top: 1px solid #45332c;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.last-bottom p {
+  font-size: 13px;
+}
